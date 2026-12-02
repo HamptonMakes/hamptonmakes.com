@@ -80,10 +80,9 @@
         %h2= section + " Books"
 
         - books.each do |book|
-          %a{name: book.image.split(".").first}
-          .book
+          .book{id: book.image.split(".").first}
             .img
-              %img{src: "images/books/#{book.image}"}
+              %img{src: "/images/books/#{book.image}", alt: ""}
             .txt
               %h3.book_title
                 %a{href: book.link}= book.title
